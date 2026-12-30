@@ -1,5 +1,11 @@
 # SequencePack 0.1.0
 
+**Copyright © 2026 Jacob Dougherty. All rights reserved.**
+
+This code is public for researchers and testers. For licensing and permissions,
+contact [drop0ne@outlook.com](mailto:drop0ne@outlook.com). I’m open to fair,
+good-faith proposals. [Read the full notice](LICENSE).
+
 Pack complete tokenized documents into fixed-width training blocks with one
 next-token label per input. Each implementation runs offline. Copy one C11
 header, one C++17 header, or one Python 3.9+ module. No packages, dependencies
